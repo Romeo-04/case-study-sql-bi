@@ -37,6 +37,9 @@
 ### Sellers Dataset
 #### One seller per row
 
+### Customers Dataset
+#### One customer per row
+
 ### 
 
 ### Dataset Findings/Observation:
